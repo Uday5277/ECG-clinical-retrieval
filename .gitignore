@@ -1,6 +1,22 @@
+# Dataset (too large for GitHub)
 data/
-__pycache__/
+*.zip
+*.wget
+
+# Model files
+checkpoints/
+embeddings/
 *.pt
 *.pkl
+*.bin
+
+# Python cache
+__pycache__/
+*.pyc
 .env
-embeddings/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/

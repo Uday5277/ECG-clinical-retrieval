@@ -18,8 +18,7 @@ SIGNAL_LENGTH   = 1000         # 10 seconds × 100Hz = 1000 time steps
 # ── Model Settings ─────────────────────────────────────
 ECG_EMBED_DIM   = 512          # output embedding size from ECG encoder
 TEXT_EMBED_DIM  = 512          # output embedding size from text encoder
-TEXT_MODEL_NAME = "emilyalsentzer/Bio_ClinicalBERT"   # HuggingFace model
-
+TEXT_MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 # ── Training Settings ──────────────────────────────────
 BATCH_SIZE      = 32
 LEARNING_RATE   = 1e-4
